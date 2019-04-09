@@ -21,6 +21,7 @@
 * [main page to get to many examples for the motors](https://github.com/REVrobotics/SPARK-MAX-Examples/tree/master/Java)
 * [Basic Reading Encoder Value](https://github.com/REVrobotics/SPARK-MAX-Examples/blob/master/Java/Read%20Encoder%20Values/src/main/java/frc/robot/Robot.java)
 * [something about limit switches (is this buit in or just how to use??)](https://github.com/REVrobotics/SPARK-MAX-Examples/blob/master/Java/Limit%20Switch/src/main/java/frc/robot/Robot.java)
+* [Needed Java API Code and Client Applications/Firmware](http://www.revrobotics.com/sparkmax-software/#java-api)
 
 # how to do
 * general subsystem
